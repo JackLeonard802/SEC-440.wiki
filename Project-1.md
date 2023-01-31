@@ -80,3 +80,57 @@ set service ssh listen-address '0.0.0.0'
 set system host-name 'vyos02-jack'
 set system name-server '10.0.17.2'
 ```
+
+# Google Authenticator MFA
+
+## Installation
+```
+sudo apt-get update
+sudo apt-get install libpam-google-authenticator
+google-authenticator
+```
+Answer yes (y) to all defauklts
+
+## OpenSSH Configuration
+```
+sudo nano /etc/pam.d/sshd
+```
+```
+. . .
+# Standard Un*x password updating.
+@include common-password
+auth required pam_google_authenticator.so nullok
+```
+```
+sudo nano /etc/ssh/sshd_config
+```
+```
+. . .
+# Change to yes to enable challenge-response passwords (beware issues with
+# some PAM modules and threads)
+ChallengeResponseAuthentication yes
+. . .
+```
+```
+sudo systemctl restart sshd.service
+```
+```
+sudo nano /etc/ssh/sshd_config
+```
+```
+. . .
+UsePAM yes
+AuthenticationMethods publickey,password publickey,keyboard-interactive
+```
+```
+sudo nano /etc/pam.d/sshd
+```
+```
+. . .
+# Standard Un*x authentication.
+#@include common-auth
+. . .
+```
+```
+sudo systemctl restart sshd.service
+```
