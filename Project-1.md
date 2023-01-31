@@ -134,3 +134,9 @@ sudo nano /etc/pam.d/sshd
 ```
 sudo systemctl restart sshd.service
 ```
+
+# Reflection
+
+I found this project to be pretty straightforward, and it was a nice introduction to concepts that I have learned in the past. In addition to this, I explored new concepts such as VRRP and MFA. I found that I was able to set both up with relative ease, however I did encounter some difficulties. The first problem I ran into was that MFA was not working properly. This was coupled with some SSH problems, which led me to believe that there was a misconfiguration in the network settings. This turned out to be accurate, as I had not changed the default subnet mask on xubuntu-lan from its default (/8) to the correct one (/24). This solved the issue.
+
+Another issue I encountered was that I was unable to access websites from xubuntu-lan. This turned out to be an issue with dns forwarding. When I had configured VRRP, I had not adjusted the dns forwarding listen address on vyos1 to the new virtual address. Additionally, I had no dns forwarding configured on vyos2. Once I had configured this, I was able to connect to the internet properly.
