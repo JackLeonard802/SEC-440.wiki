@@ -1,3 +1,14 @@
+# Implementation Plan
+
+1. Configure OPT interface on vyos firewalls
+1. Configure VRRP groups on vyos firewalls
+1. Remove port forwarding on vyos firewalls for WAN>LAN
+1. Configure port forwarding on vyos firewalls for WAN>OPT
+1. Configure web02
+1. Configure ha1
+1. Configure ha2
+
+
 # VyOS01 Configuration
 
 # VyOS02 Configuration
