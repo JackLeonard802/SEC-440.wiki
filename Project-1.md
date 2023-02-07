@@ -89,7 +89,7 @@ sudo apt-get update
 sudo apt-get install libpam-google-authenticator
 google-authenticator
 ```
-Answer yes (y) to all defauklts
+Answer yes (y) to all defaults
 
 ## OpenSSH Configuration
 ```
