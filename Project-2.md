@@ -19,14 +19,19 @@
 
 # Web01 Configuration
 
-`sudo vi /var/www/html/index.html`
+* `sudo vi /var/www/html/index.html`
 ```
 web01-jack
 ```
-`systemctl restart httpd`
-`systemctl restart network`
-`firewall-cmd --add-port=80/tcp --permanent`
+* `systemctl restart httpd`
+
 # Web02 Configuration
+
+* `sudo vi /var/www/html/index.html`
+```
+web02-jack
+```
+* `systemctl restart httpd`
 
 # netplan
 
