@@ -153,3 +153,5 @@ web02-jack
 
 # netplan
 
+* Example netplan config (ha2)
+<img width="606" alt="image" src="https://user-images.githubusercontent.com/71239122/220013915-b4346104-82fa-457b-bed7-26418d19d2be.png">
