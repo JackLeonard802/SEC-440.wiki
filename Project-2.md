@@ -120,10 +120,20 @@ set system name-server '10.0.17.2'
 
 # HA1 Configuration
 
-/etc/keepalived/keepalived.conf configuration
+* /etc/keepalived/keepalived.conf configuration
 <img width="553" alt="image" src="https://user-images.githubusercontent.com/71239122/220012620-67c6077c-94e7-401a-8507-eedcf70803d7.png">
 
+* /etc/haproxy/haproxy.cfg configuration
+<img width="498" alt="image" src="https://user-images.githubusercontent.com/71239122/220013169-b2f59b28-fda8-40dd-9446-7120ded58417.png">
+
 # HA2 Configuration
+
+* /etc/keepalived/keepalived.conf
+<img width="550" alt="image" src="https://user-images.githubusercontent.com/71239122/220013425-2bdd3cc2-f84e-48ee-9548-788a21863976.png">
+
+* /etc/haproxy/haproxy.cfg
+<img width="507" alt="image" src="https://user-images.githubusercontent.com/71239122/220013521-b8ab801c-e642-43ae-85fa-ec3007c0117a.png">
+
 
 # Web01 Configuration
 
