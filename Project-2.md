@@ -120,6 +120,7 @@ set system name-server '10.0.17.2'
 
 # HA1 Configuration
 
+/etc/keepalived/keepalived.conf configuration
 <img width="553" alt="image" src="https://user-images.githubusercontent.com/71239122/220012620-67c6077c-94e7-401a-8507-eedcf70803d7.png">
 
 # HA2 Configuration
