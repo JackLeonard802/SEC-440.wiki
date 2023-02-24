@@ -1,0 +1,3 @@
+# Reflection
+
+This assignment proved much more challenging than I originally anticipated. I found that as simple as the concept seemed, execution was a different story. I found that the format of encryption keys was very important when programming this kind of thing in Python. Additionally, converting between data types was also incredibly important. As such, many of the elements of this program are hard-coded, as otherwise the assignment would have taken much longer to complete. In the end though, I find that we were able to deliver an effective result that met all of the expectations of the assignment.
