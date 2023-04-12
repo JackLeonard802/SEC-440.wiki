@@ -141,4 +141,4 @@ python3 webapp.py
 
 # Reflection
 
-This lab went relatively smoothly, with some hiccups. I find that implementing an OAuth application using Amazon EC2 in the way we did may not be entirely practical. This is mainly because the public DNS and IP are subject to change, and thus in order to access the OAuth application the end-user must always have the current DNS/IP. By completing this lab, I can see the usefulness that OAuth can provide to an application.
+This lab went relatively smoothly, with some hiccups. I find that implementing an OAuth application using Amazon EC2 in the way we did may not be entirely practical. This is mainly because the public DNS and IP are subject to change, and thus in order to access the OAuth application the end-user must always have the current DNS/IP. One issue I had was that I used the wrong IP addresses when creating my PROD OAuth app, but this was easily alleviated. By completing this lab, I can see the usefulness that OAuth can provide to an application, and the benefits that it provides to an end-user.
