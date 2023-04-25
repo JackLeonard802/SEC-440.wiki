@@ -1,13 +1,13 @@
 # AD01
 
-Install ADDS
-Create DHCP server (optional)
-Create named domain admin / named users
+* Install ADDS
+* Create DHCP server (optional)
+* Create named domain admin / named users
 
 # FS01
 
-Join to domain
-Add systems to WAC
+* Join to domain
+* Add systems to WAC
 
 ## Navigating to Windows Admin Center
 
